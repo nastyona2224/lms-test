@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "DVFU LMS Collector",
+  "version": "0.1.0",
+  "description": "Сбор учебных материалов дисциплины, доступных текущему пользователю LMS ДВФУ.",
+  "permissions": ["storage", "tabs", "scripting", "downloads"],
+  "host_permissions": ["https://lms.dvfu.ru/*", "https://go.teachbase.ru/*"],
+  "action": { "default_title": "Открыть DVFU LMS Collector" },
+  "background": { "service_worker": "background.js", "type": "module" }
+}

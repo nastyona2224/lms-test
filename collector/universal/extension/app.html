@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DVFU LMS Collector</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">ДВ</div>
+    <div>
+      <p class="eyebrow">DVFU LMS</p>
+      <h1>Сборщик материалов</h1>
+    </div>
+    <span class="local-badge">Локально</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Подготовка к ChatGPT</p>
+        <h2>Одна дисциплина — всё доступное содержание</h2>
+        <p class="muted">Сбор идёт из открытых страниц LMS в вашем браузере. Доступы не копируются, а материалы не отправляются на внешние серверы.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true"><span>PDF</span><span>DOCX</span><span>XLSX</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><div><p class="eyebrow">Шаг 1</p><h2>Выберите дисциплину</h2></div><button id="open-lms" class="button secondary">Открыть LMS</button></div>
+      <p id="source-label" class="muted">Проверяю открытую вкладку LMS…</p>
+      <div class="row">
+        <button id="scan-courses" class="button primary">Найти дисциплины на странице</button>
+        <label class="select-wrap" for="course-select"><span>Дисциплина</span><select id="course-select"><option value="">Сначала просканируйте страницу LMS</option></select></label>
+        <button id="start-collection" class="button primary" disabled>Собрать дисциплину</button>
+      </div>
+      <div class="separate-tool">
+        <div><strong>Встроенный PDF viewer</strong><p>Отдельно сохраняет отрисованные страницы, если LMS не даёт скачать оригинал.</p></div>
+        <button id="save-viewer" class="button secondary">Сохранить PDF из открытой вкладки</button>
+      </div>
+    </section>
+
+    <section class="panel progress-panel">
+      <div class="section-heading"><div><p class="eyebrow">Шаг 2</p><h2>Сбор и восстановление</h2></div><button id="resume-collection" class="button secondary" hidden>Продолжить сбор</button></div>
+      <div class="status-line"><span id="status-dot" class="dot"></span><span id="status-text">Готов к работе. Откройте список дисциплин в LMS и начните сканирование.</span></div>
+      <div id="progress-track" class="progress-track" hidden><span id="progress-fill"></span></div>
+      <div id="collection-summary" class="summary-grid" hidden></div>
+      <ol id="activity-log" class="activity-log" aria-live="polite"></ol>
+    </section>
+
+    <section class="panel export-panel">
+      <div class="section-heading"><div><p class="eyebrow">Шаг 3</p><h2>Экспорт</h2></div><button id="export-course" class="button primary" disabled>Скачать ZIP и PDF</button></div>
+      <p class="muted">ZIP содержит исходные файлы, HTML или текст материалов и манифест порядка. Единый PDF включает текст и страницы встроенных PDF, сохранённые через отдельный viewer-сборщик.</p>
+      <div class="support-grid">
+        <div><span class="support-icon">✓</span><span><strong>Скачивание оригинала</strong><small>PDF, Office и другие файлы по доступной ссылке</small></span></div>
+        <div><span class="support-icon">✓</span><span><strong>Текст и HTML</strong><small>Страницы материалов и задания</small></span></div>
+        <div><span class="support-icon neutral">~</span><span><strong>Office</strong><small>DOCX, PPTX и XLSX: пробное локальное извлечение текста, пока без проверки на файлах LMS</small></span></div>
+        <div><span class="support-icon neutral">↗</span><span><strong>Видео</strong><small>Ссылка сохраняется в манифест; поток не скачивается</small></span></div>
+      </div>
+      <p class="footnote">DOC, PPT и XLS сохраняются как оригиналы. Их преобразование в текст или PDF не заявлено. Доступность формата зависит от ссылки, которую показывает LMS.</p>
+    </section>
+  </main>
+  <footer>DVFU LMS Collector · Ход работы сохраняется в локальном хранилище браузера.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
