@@ -1,0 +1,1 @@
+javascript:(()=>{const s=document.createElement('script');s.src='https://raw.githubusercontent.com/nastyona2224/lms-test/main/collector/collector.js?'+Date.now();document.documentElement.appendChild(s)})()
