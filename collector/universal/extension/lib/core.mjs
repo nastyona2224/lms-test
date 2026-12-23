@@ -45,6 +45,20 @@ export function sessionIdFromUrl(value) {
   }
 }
 
+export function pageHasUsefulContent(page, value = page?.url) {
+  if (!page) return false;
+  const links = Array.isArray(page.links) ? page.links : [];
+  if (links.some(link => link.kind === "material" || link.kind === "file") || page.media?.length || page.pdfViewer?.detected) return true;
+  const text = String(page.bodyText ?? "").trim();
+  let path = "";
+  try { path = new URL(value).pathname; } catch {}
+  const courseShell = /\/education\/listener\/(?:course_sessions\/\d+(?:\/(?:info|discussions))?|course_player\/sessions\/\d+)\/?$/i.test(path);
+  if (courseShell) {
+    return text.length >= 180 && (Boolean(String(page.heading ?? "").trim()) || /содержан|материал|тема|лекц|задан|документ/i.test(text));
+  }
+  return text.length >= 80 || links.some(link => link.kind === "course");
+}
+
 export function materialRoute(value) {
   try {
     const url = new URL(value, LMS_ORIGIN);

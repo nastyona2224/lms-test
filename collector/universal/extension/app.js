@@ -1,6 +1,6 @@
 import {
   LMS_ORIGIN, compareOrder, errorMessage, fileNameFromUrl, isLmsUrl, materialKey, normalizeLmsUrl,
-  safeName, sessionIdFromUrl, typeFromFileName, viewerPageKey
+  pageHasUsefulContent, safeName, sessionIdFromUrl, typeFromFileName, viewerPageKey
 } from "./lib/core.mjs";
 import { getAllArtifacts, getArtifact, putArtifact } from "./lib/store.mjs";
 import { makeZip } from "./lib/zip.mjs";
@@ -38,7 +38,7 @@ async function saveJob(job) {
 function renderJob(job) {
   el("resume-collection").hidden = !job || job.phase === "done";
   el("resume-collection").disabled = state.busy;
-  el("export-course").disabled = !job || !(job.items?.length || job.looseFiles?.length || job.unavailablePages?.length) || state.busy;
+  el("export-course").disabled = !job || !(job.items?.length || job.looseFiles?.length) || state.busy;
   el("collection-summary").hidden = !job;
   if (!job) return;
   const items = job.items?.length ?? 0;
@@ -135,15 +135,13 @@ async function withLmsTab(url, action) {
 }
 
 async function scanPageInTab(tabId) {
-  let lastPage = null;
-  for (let attempt = 0; attempt < 24; attempt++) {
+  for (let attempt = 0; attempt < 40; attempt++) {
     const response = await chrome.tabs.sendMessage(tabId, { type: "scan-page" });
     if (!response?.ok) throw new Error(response?.error || "Страница не вернула данные");
-    lastPage = response.page;
-    if (lastPage.bodyText?.trim() || lastPage.links?.length || lastPage.media?.length || lastPage.pdfViewer?.detected) return lastPage;
+    if (pageHasUsefulContent(response.page)) return response.page;
     await wait(500);
   }
-  throw new Error("Страница LMS не показала содержимое после загрузки");
+  throw new Error("Не удалось дождаться содержимого страницы LMS. Возможно, список курса ещё загружается или LMS оставила страницу пустой.");
 }
 
 async function scanCourses() {
@@ -216,7 +214,7 @@ async function discoverCourse(job) {
     let page;
     try { page = await withLmsTab(url, tabId => scanPageInTab(tabId)); }
     catch (error) {
-      if (/не показала содержимое после загрузки/i.test(errorMessage(error))) {
+      if (/не показала содержимое после загрузки|не удалось дождаться содержимого страницы LMS/i.test(errorMessage(error))) {
         visited.add(url);
         job.visited = [...visited];
         job.currentUrl = null;
@@ -348,6 +346,13 @@ async function collectMaterial(job, item, index) {
 async function runCollection(job) {
   if (job.phase === "discover") await discoverCourse(job);
   if (job.phase !== "collect") return;
+  if (!job.items.length && !job.looseFiles.length) {
+    job.phase = "done";
+    await saveJob(job);
+    setStatus("Материалы не найдены. Сбор не удался: откройте страницу курса в LMS и повторите попытку.", "error");
+    log("Пустой результат не считается успешным сбором. Проверьте, что в LMS открыт раздел «Содержание курса».", true);
+    return;
+  }
   const completed = new Set(job.completed ?? []);
   for (let index = 0; index < job.items.length; index++) {
     const item = job.items[index];

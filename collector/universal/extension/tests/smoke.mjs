@@ -14,7 +14,7 @@ globalThis.DecompressionStream ??= class {
   }
 };
 import {
-  compareOrder, fileNameFromUrl, isLmsUrl, materialKey, materialRoute, normalizeLmsUrl,
+  compareOrder, fileNameFromUrl, isLmsUrl, materialKey, materialRoute, normalizeLmsUrl, pageHasUsefulContent,
   safeName, sessionIdFromUrl, typeFromFileName, viewerPageKey
 } from "../lib/core.mjs";
 import { crc32, makeZip, readZipEntries } from "../lib/zip.mjs";
@@ -28,6 +28,9 @@ assert.equal(isLmsUrl("http://go.teachbase.ru/education/listener/home"), false);
 assert.equal(normalizeLmsUrl("/education/listener/course_sessions/123"), "https://go.teachbase.ru/education/listener/course_sessions/123");
 assert.equal(normalizeLmsUrl("https://example.org/file.pdf"), null);
 assert.equal(sessionIdFromUrl("https://go.teachbase.ru/education/listener/course_player/sessions/4321/materials/99"), "4321");
+assert.equal(pageHasUsefulContent({ bodyText: "Главная Моё обучение", links: [{ kind: "page" }] }, "https://lms.dvfu.ru/education/listener/course_sessions/123"), false);
+assert.equal(pageHasUsefulContent({ heading: "Экономика", bodyText: "Содержание курса ".repeat(20), links: [] }, "https://lms.dvfu.ru/education/listener/course_sessions/123"), true);
+assert.equal(pageHasUsefulContent({ bodyText: "", links: [{ kind: "material" }] }, "https://lms.dvfu.ru/education/listener/course_sessions/123"), true);
 assert.deepEqual(materialRoute("https://go.teachbase.ru/education/listener/course_player/sessions/4321/materials/99"), { sessionId: "4321", materialId: "99" });
 assert.equal(materialKey("https://go.teachbase.ru/materials/99"), "material:https://go.teachbase.ru/materials/99");
 assert.equal(viewerPageKey("https://go.teachbase.ru/materials/99", 4), "viewer:https://go.teachbase.ru/materials/99:000004");
@@ -93,4 +96,4 @@ const xrefMatch = pdfText.match(/startxref\n(\d+)\n%%EOF$/);
 assert.ok(xrefMatch);
 assert.equal(pdfText.slice(Number(xrefMatch[1]), Number(xrefMatch[1]) + 4), "xref");
 
-console.log("smoke tests: 33 assertions passed");
+console.log("smoke tests: 36 assertions passed");
