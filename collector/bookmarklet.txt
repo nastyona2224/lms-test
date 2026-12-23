@@ -1,1 +1,152 @@
-javascript:(()=>{eval(decodeURIComponent('(()%20%3D%3E%20%7B%0A%20%20%22use%20strict%22%3B%0A%20%20const%20MATERIALS%20%3D%20%5B%0A%20%20%20%20%5B%22%D0%9E%20%D0%BA%D1%83%D1%80%D1%81%D0%B5.%20%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%9C%D0%B0%D0%BA%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%83%22%2C%20%223886169%22%5D%2C%0A%20%20%20%20%5B%22%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%201%3A%20%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D0%B8%22%2C%20%223967115%22%5D%2C%0A%20%20%20%20%5B%22%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D1%81%D1%82%3A%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%82%D1%8C%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5%D0%BC%22%2C%20%223967117%22%5D%2C%0A%20%20%20%20%5B%22%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83%20%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8%20%D1%80%D0%B0%D1%81%D1%82%D1%83%D1%82%3A%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%A1%D0%BE%D0%BB%D0%BE%D1%83%20%D0%B1%D0%B5%D0%B7%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B5%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8%22%2C%20%223967119%22%5D%2C%0A%20%20%20%20%5B%22%D0%AD%D0%BD%D0%B4%D0%BE%D0%B3%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D1%81%D1%82%22%2C%20%223967120%22%5D%2C%0A%20%20%20%20%5B%22%D0%94%D0%BE%D0%B3%D0%BE%D0%BD%D1%8F%D1%8E%D1%89%D0%B5%D0%B5%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5%20%D0%B8%20%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D0%B3%D0%B5%D0%BD%D1%86%D0%B8%D1%8F%22%2C%20%223967121%22%5D%2C%0A%20%20%20%20%5B%22%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F%20%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D1%80%D0%BE%D1%81%D1%82%D0%B0%3A%20%D0%BE%D1%82%20%D0%9C%D0%B0%D0%BB%D1%8C%D1%82%D1%83%D1%81%D0%B0%20%D0%BA%20%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%20%D1%80%D0%BE%D1%81%D1%82%D1%83%22%2C%20%223967122%22%5D%2C%0A%20%20%20%20%5B%22%D0%9E%D1%82%20%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%80%D0%BE%D1%81%D1%82%D0%B0%20%D0%BA%20%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%BC%20%D0%BA%D0%BE%D0%BB%D0%B5%D0%B1%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%22%2C%20%223967123%22%5D%2C%0A%20%20%20%20%5B%22%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D1%86%D0%B8%D0%BA%D0%BB%D1%8B%2C%20%D0%B1%D0%B5%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8%D1%86%D0%B0%20%D0%B8%20%D0%B8%D0%BD%D1%84%D0%BB%D1%8F%D1%86%D0%B8%D1%8F%22%2C%20%223967124%22%5D%2C%0A%20%20%20%20%5B%22%D0%94%D0%B5%D0%BD%D1%8C%D0%B3%D0%B8%20%D0%B8%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%22%2C%20%223967125%22%5D%0A%20%20%5D%3B%0A%20%20const%20DB_NAME%20%3D%20%22DVFU_LMS_COLLECTOR%22%3B%0A%20%20const%20STORE%20%3D%20%22pages%22%3B%0A%20%20const%20currentId%20%3D%20location.pathname.match(%2F%5C%2Fmaterials%5C%2F(%5Cd%2B)%2F)%3F.%5B1%5D%3B%0A%20%20if%20(!currentId)%20%7B%20alert(%22%D0%9E%D1%82%D0%BA%D1%80%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%B2%20LMS%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%BC%20%D1%81%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%D0%B0.%22)%3B%20return%3B%20%7D%0A%0A%20%20const%20old%20%3D%20document.getElementById(%22dvfu-collector-panel%22)%3B%0A%20%20if%20(old)%20old.remove()%3B%0A%20%20const%20panel%20%3D%20document.createElement(%22section%22)%3B%0A%20%20panel.id%20%3D%20%22dvfu-collector-panel%22%3B%0A%20%20panel.style.cssText%20%3D%20%22position%3Afixed%3Bz-index%3A2147483647%3Bright%3A10px%3Bbottom%3A10px%3Bwidth%3Amin(340px%2Ccalc(100vw%20-%2020px))%3Bmax-height%3A75vh%3Boverflow%3Aauto%3Bbackground%3A%23fff%3Bcolor%3A%23111%3Bborder%3A2px%20solid%20%23333%3Bborder-radius%3A12px%3Bpadding%3A12px%3Bfont%3A14px%20Arial%3Bbox-shadow%3A0%204px%2024px%20%230006%22%3B%0A%20%20panel.innerHTML%20%3D%20'%3Cb%3EDVFU%20%E2%80%94%20%D1%81%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2%3C%2Fb%3E%3Cdiv%20id%3D%22dvfu-status%22%20style%3D%22margin%3A8px%200%22%3E%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D1%83%E2%80%A6%3C%2Fdiv%3E%3Cdiv%20style%3D%22display%3Agrid%3Bgap%3A7px%22%3E%3Cbutton%20id%3D%22dvfu-collect%22%3E%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20%D1%8D%D1%82%D0%BE%D0%B3%D0%BE%20PDF%3C%2Fbutton%3E%3Cbutton%20id%3D%22dvfu-next%22%3E%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%3C%2Fbutton%3E%3Cbutton%20id%3D%22dvfu-export%22%3E%D0%A1%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%3C%2Fbutton%3E%3Cbutton%20id%3D%22dvfu-count%22%3E%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5%3C%2Fbutton%3E%3Cbutton%20id%3D%22dvfu-close%22%3E%D0%97%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%3C%2Fbutton%3E%3C%2Fdiv%3E%3Csmall%20style%3D%22display%3Ablock%3Bmargin-top%3A8px%22%3E%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%20%D1%8D%D1%82%D1%83%20%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D1%83%20%D0%B5%D1%89%D1%91%20%D1%80%D0%B0%D0%B7.%20%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B5%D1%81%D1%81%20%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D1%81%D1%8F%20%D0%B2%20IndexedDB.%3C%2Fsmall%3E'%3B%0A%20%20document.body.appendChild(panel)%3B%0A%20%20const%20status%20%3D%20panel.querySelector(%22%23dvfu-status%22)%3B%0A%20%20const%20say%20%3D%20s%20%3D%3E%20%7B%20status.textContent%20%3D%20s%3B%20%7D%3B%0A%20%20const%20button%20%3D%20id%20%3D%3E%20panel.querySelector(%22%23%22%20%2B%20id)%3B%0A%20%20const%20openDB%20%3D%20()%20%3D%3E%20new%20Promise((resolve%2Creject)%20%3D%3E%20%7B%0A%20%20%20%20const%20req%20%3D%20indexedDB.open(DB_NAME%2C%201)%3B%0A%20%20%20%20req.onupgradeneeded%20%3D%20()%20%3D%3E%20%7B%0A%20%20%20%20%20%20const%20db%20%3D%20req.result%3B%0A%20%20%20%20%20%20if%20(!db.objectStoreNames.contains(STORE))%20db.createObjectStore(STORE%2C%20%7BkeyPath%3A%22key%22%7D)%3B%0A%20%20%20%20%7D%3B%0A%20%20%20%20req.onsuccess%20%3D%20()%20%3D%3E%20resolve(req.result)%3B%0A%20%20%20%20req.onerror%20%3D%20()%20%3D%3E%20reject(req.error)%3B%0A%20%20%7D)%3B%0A%20%20const%20put%20%3D%20async%20record%20%3D%3E%20%7B%0A%20%20%20%20const%20db%20%3D%20await%20openDB()%3B%0A%20%20%20%20await%20new%20Promise((resolve%2Creject)%20%3D%3E%20%7B%0A%20%20%20%20%20%20const%20tx%20%3D%20db.transaction(STORE%2C%22readwrite%22)%3B%0A%20%20%20%20%20%20tx.objectStore(STORE).put(record)%3B%0A%20%20%20%20%20%20tx.oncomplete%20%3D%20resolve%3B%20tx.onerror%20%3D%20()%20%3D%3E%20reject(tx.error)%3B%0A%20%20%20%20%7D)%3B%0A%20%20%20%20db.close()%3B%0A%20%20%7D%3B%0A%20%20const%20all%20%3D%20async%20()%20%3D%3E%20%7B%0A%20%20%20%20const%20db%20%3D%20await%20openDB()%3B%0A%20%20%20%20const%20result%20%3D%20await%20new%20Promise((resolve%2Creject)%20%3D%3E%20%7B%0A%20%20%20%20%20%20const%20req%20%3D%20db.transaction(STORE%2C%22readonly%22).objectStore(STORE).getAll()%3B%0A%20%20%20%20%20%20req.onsuccess%20%3D%20()%20%3D%3E%20resolve(req.result)%3B%20req.onerror%20%3D%20()%20%3D%3E%20reject(req.error)%3B%0A%20%20%20%20%7D)%3B%0A%20%20%20%20db.close()%3B%20return%20result%3B%0A%20%20%7D%3B%0A%20%20const%20wait%20%3D%20ms%20%3D%3E%20new%20Promise(r%20%3D%3E%20setTimeout(r%2Cms))%3B%0A%20%20const%20getCanvas%20%3D%20page%20%3D%3E%20%7B%0A%20%20%20%20const%20canvases%20%3D%20%5B...document.querySelectorAll(%22canvas.react-pdf__Page__canvas%22)%5D%3B%0A%20%20%20%20return%20canvases.find(c%20%3D%3E%20Number(c.closest(%22%5Bdata-page-number%5D%22)%3F.getAttribute(%22data-page-number%22))%20%3D%3D%3D%20page)%0A%20%20%20%20%20%20%7C%7C%20canvases.find(c%20%3D%3E%20Number(c.getAttribute(%22data-page-number%22))%20%3D%3D%3D%20page)%0A%20%20%20%20%20%20%7C%7C%20(page%20%3D%3D%3D%20Number(document.querySelector(%22input.pdf-controls__value%22)%3F.value)%20%3F%20canvases.find(c%20%3D%3E%20c.width%20%3E%20500%20%26%26%20c.height%20%3E%20300)%20%3A%20null)%3B%0A%20%20%7D%3B%0A%20%20const%20getTotal%20%3D%20()%20%3D%3E%20%7B%0A%20%20%20%20const%20input%20%3D%20document.querySelector(%22input.pdf-controls__value%22)%3B%0A%20%20%20%20const%20candidates%20%3D%20%5Binput%3F.max%2C%20input%3F.getAttribute(%22max%22)%2C%20input%3F.getAttribute(%22aria-valuemax%22)%5D%3B%0A%20%20%20%20for%20(const%20x%20of%20candidates)%20if%20(x%20%26%26%20%2F%5E%5Cd%2B%24%2F.test(String(x))%20%26%26%20Number(x)%3E0)%20return%20Number(x)%3B%0A%20%20%20%20const%20root%20%3D%20input%3F.parentElement%3F.parentElement%20%7C%7C%20document.body%3B%0A%20%20%20%20const%20text%20%3D%20(root.innerText%20%7C%7C%20%22%22).replace(%2F%5Cs%2B%2Fg%2C%22%20%22)%3B%0A%20%20%20%20const%20patterns%20%3D%20%5B%2F%5C%2F%5Cs*(%5Cd%7B1%2C4%7D)%5Cb%2F%2C%20%2F%D0%B8%D0%B7%5Cs*(%5Cd%7B1%2C4%7D)%2Fi%2C%20%2Fof%5Cs*(%5Cd%7B1%2C4%7D)%2Fi%5D%3B%0A%20%20%20%20for%20(const%20re%20of%20patterns)%20%7B%20const%20m%20%3D%20text.match(re)%3B%20if%20(m%20%26%26%20Number(m%5B1%5D)%3E0)%20return%20Number(m%5B1%5D)%3B%20%7D%0A%20%20%20%20return%20null%3B%0A%20%20%7D%3B%0A%20%20const%20setPage%20%3D%20async%20page%20%3D%3E%20%7B%0A%20%20%20%20const%20input%20%3D%20document.querySelector(%22input.pdf-controls__value%22)%3B%0A%20%20%20%20if%20(!input)%20throw%20new%20Error(%22%D0%9D%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%D0%BE%20%D0%BF%D0%BE%D0%BB%D0%B5%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PDF.%22)%3B%0A%20%20%20%20const%20setter%20%3D%20Object.getOwnPropertyDescriptor(HTMLInputElement.prototype%2C%22value%22).set%3B%0A%20%20%20%20setter.call(input%2CString(page))%3B%0A%20%20%20%20input.dispatchEvent(new%20Event(%22input%22%2C%7Bbubbles%3Atrue%7D))%3B%0A%20%20%20%20input.dispatchEvent(new%20Event(%22change%22%2C%7Bbubbles%3Atrue%7D))%3B%0A%20%20%20%20input.dispatchEvent(new%20KeyboardEvent(%22keydown%22%2C%7Bkey%3A%22Enter%22%2Cbubbles%3Atrue%7D))%3B%0A%20%20%20%20input.dispatchEvent(new%20KeyboardEvent(%22keyup%22%2C%7Bkey%3A%22Enter%22%2Cbubbles%3Atrue%7D))%3B%0A%20%20%20%20input.blur()%3B%0A%20%20%20%20for%20(let%20i%3D0%3Bi%3C35%3Bi%2B%2B)%20%7B%0A%20%20%20%20%20%20await%20wait(250)%3B%0A%20%20%20%20%20%20const%20canvas%20%3D%20getCanvas(page)%3B%0A%20%20%20%20%20%20if%20(canvas%20%26%26%20canvas.width%3E500%20%26%26%20canvas.height%3E300)%20return%20canvas%3B%0A%20%20%20%20%7D%0A%20%20%20%20throw%20new%20Error(%22%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%22%20%2B%20page%20%2B%20%22%3A%20PDF%20%D0%BD%D0%B5%20%D1%83%D1%81%D0%BF%D0%B5%D0%BB%20%D0%BE%D1%82%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F.%22)%3B%0A%20%20%7D%3B%0A%20%20const%20blobOf%20%3D%20canvas%20%3D%3E%20new%20Promise((resolve%2Creject)%20%3D%3E%20canvas.toBlob(b%20%3D%3E%20b%20%3F%20resolve(b)%20%3A%20reject(new%20Error(%22%D0%9D%D0%B5%20%D1%83%D0%B4%D0%B0%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B.%22))%2C%22image%2Fpng%22))%3B%0A%20%20const%20collect%20%3D%20async%20()%20%3D%3E%20%7B%0A%20%20%20%20const%20input%20%3D%20document.querySelector(%22input.pdf-controls__value%22)%3B%0A%20%20%20%20if%20(!input)%20throw%20new%20Error(%22%D0%9D%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B5%20%D0%BD%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D0%BD%20PDF%20viewer.%20%D0%92%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%2C%20%D1%8D%D1%82%D0%BE%20%D0%BD%D0%B5%20PDF-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB.%22)%3B%0A%20%20%20%20const%20total%20%3D%20getTotal()%3B%0A%20%20%20%20if%20(!total)%20throw%20new%20Error(%22%D0%9D%D0%B5%20%D1%83%D0%B4%D0%B0%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BD%D0%B0%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%20%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BE%D0%B1%D1%89%D0%B5%D0%B5%20%D1%87%D0%B8%D1%81%D0%BB%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86.%20%D0%A1%D0%B1%D0%BE%D1%80%20%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%2C%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B.%22)%3B%0A%20%20%20%20const%20title%20%3D%20MATERIALS.find(x%3D%3Ex%5B1%5D%3D%3D%3DcurrentId)%3F.%5B0%5D%20%7C%7C%20document.title%3B%0A%20%20%20%20let%20done%3D0%3B%0A%20%20%20%20for%20(let%20page%3D1%3B%20page%3C%3Dtotal%3B%20page%2B%2B)%20%7B%0A%20%20%20%20%20%20say(%22%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%22%20%2B%20currentId%20%2B%20%22%3A%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%22%20%2B%20page%20%2B%20%22%20%D0%B8%D0%B7%20%22%20%2B%20total)%3B%0A%20%20%20%20%20%20const%20canvas%20%3D%20await%20setPage(page)%3B%0A%20%20%20%20%20%20const%20blob%20%3D%20await%20blobOf(canvas)%3B%0A%20%20%20%20%20%20await%20put(%7Bkey%3AcurrentId%2B%22%3A%22%2BString(page).padStart(4%2C%220%22)%2CmaterialId%3AcurrentId%2Ctitle%2Cpage%2Ctotal%2Cblob%2CsavedAt%3ADate.now()%7D)%3B%0A%20%20%20%20%20%20done%2B%2B%3B%0A%20%20%20%20%7D%0A%20%20%20%20say(%22%D0%93%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%3A%20%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%BE%20%22%20%2B%20done%20%2B%20%22%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0%20%22%20%2B%20currentId%20%2B%20%22.%22)%3B%0A%20%20%7D%3B%0A%20%20const%20dataUrl%20%3D%20blob%20%3D%3E%20new%20Promise((resolve%2Creject)%20%3D%3E%20%7B%0A%20%20%20%20const%20reader%20%3D%20new%20FileReader()%3B%20reader.onload%3D()%3D%3Eresolve(reader.result)%3B%20reader.onerror%3D()%3D%3Ereject(reader.error)%3B%20reader.readAsDataURL(blob)%3B%0A%20%20%7D)%3B%0A%20%20button(%22dvfu-collect%22).onclick%20%3D%20async%20()%20%3D%3E%20%7B%0A%20%20%20%20button(%22dvfu-collect%22).disabled%3Dtrue%3B%0A%20%20%20%20try%20%7B%20await%20collect()%3B%20%7D%20catch(e)%20%7B%20say(%22%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%3A%20%22%20%2B%20e.message)%3B%20%7D%0A%20%20%20%20finally%20%7B%20button(%22dvfu-collect%22).disabled%3Dfalse%3B%20%7D%0A%20%20%7D%3B%0A%20%20button(%22dvfu-next%22).onclick%20%3D%20()%20%3D%3E%20%7B%0A%20%20%20%20const%20i%3DMATERIALS.findIndex(x%3D%3Ex%5B1%5D%3D%3D%3DcurrentId)%3B%0A%20%20%20%20if%20(i%3C0%20%7C%7C%20i%3D%3D%3DMATERIALS.length-1)%20%7B%20say(%22%D0%AD%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%D0%B2%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B5.%22)%3B%20return%3B%20%7D%0A%20%20%20%20location.href%3D%22%2Feducation%2Flistener%2Fcourse_player%2Fsessions%2F1472957%2Fmaterials%2F%22%2BMATERIALS%5Bi%2B1%5D%5B1%5D%3B%0A%20%20%7D%3B%0A%20%20button(%22dvfu-count%22).onclick%20%3D%20async%20()%20%3D%3E%20%7B%0A%20%20%20%20try%20%7B%0A%20%20%20%20%20%20const%20records%3Dawait%20all()%3B%0A%20%20%20%20%20%20const%20ids%3D%5B...new%20Set(records.map(x%3D%3Ex.materialId))%5D%3B%0A%20%20%20%20%20%20say(%22%D0%92%20%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%3A%20%22%20%2B%20records.length%20%2B%20%22%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%3B%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2%3A%20%22%20%2B%20ids.length%20%2B%20%22%20(%22%20%2B%20ids.join(%22%2C%20%22)%20%2B%20%22).%22)%3B%0A%20%20%20%20%7D%20catch(e)%20%7B%20say(%22%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B0%3A%20%22%2Be.message)%3B%20%7D%0A%20%20%7D%3B%0A%20%20button(%22dvfu-export%22).onclick%20%3D%20async%20()%20%3D%3E%20%7B%0A%20%20%20%20button(%22dvfu-export%22).disabled%3Dtrue%3B%0A%20%20%20%20try%20%7B%0A%20%20%20%20%20%20const%20records%3D(await%20all()).sort((a%2Cb)%3D%3EMATERIALS.findIndex(x%3D%3Ex%5B1%5D%3D%3D%3Da.materialId)-MATERIALS.findIndex(x%3D%3Ex%5B1%5D%3D%3D%3Db.materialId)%20%7C%7C%20a.page-b.page)%3B%0A%20%20%20%20%20%20if%20(!records.length)%20throw%20new%20Error(%22%D0%A1%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D1%81%D0%BE%D0%B1%D0%B5%D1%80%D0%B8%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20%D1%85%D0%BE%D1%82%D1%8F%20%D0%B1%D1%8B%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20PDF.%22)%3B%0A%20%20%20%20%20%20const%20win%3Dwindow.open(%22about%3Ablank%22%2C%22_blank%22)%3B%0A%20%20%20%20%20%20if%20(!win)%20throw%20new%20Error(%22%D0%91%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%20%D0%B7%D0%B0%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%20%D0%BE%D0%BA%D0%BD%D0%BE%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0.%20%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%20%D0%B2%D1%81%D0%BF%D0%BB%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B5%20%D0%BE%D0%BA%D0%BD%D0%B0%20%D0%B4%D0%BB%D1%8F%20LMS%20%D0%B8%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B8.%22)%3B%0A%20%20%20%20%20%20win.document.write(%22%3C!doctype%20html%3E%3Chtml%3E%3Chead%3E%3Cmeta%20charset%3D'utf-8'%3E%3Ctitle%3E%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B%20%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8%20%E2%80%94%20%D0%94%D0%92%D0%A4%D0%A3%3C%2Ftitle%3E%3Cstyle%3E%40page%7Bsize%3AA4%3Bmargin%3A5mm%7Dbody%7Bmargin%3A0%7Dfigure%7Bmargin%3A0%3Bpage-break-after%3Aalways%3Bbreak-after%3Apage%7Dimg%7Bdisplay%3Ablock%3Bwidth%3A100%25%3Bheight%3Aauto%3Bmax-height%3A287mm%3Bobject-fit%3Acontain%7Dfigcaption%7Bfont%3A9px%20Arial%3Bcolor%3A%23555%3Btext-align%3Acenter%3Bmargin%3A2mm%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Ch3%3E%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%C2%AB%D0%9C%D0%B0%D0%BA%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0%C2%BB%3C%2Fh3%3E%3C%2Fbody%3E%3C%2Fhtml%3E%22)%3B%0A%20%20%20%20%20%20const%20body%3Dwin.document.body%3B%0A%20%20%20%20%20%20for%20(const%20rec%20of%20records)%20%7B%0A%20%20%20%20%20%20%20%20const%20fig%3Dwin.document.createElement(%22figure%22)%3B%0A%20%20%20%20%20%20%20%20const%20img%3Dwin.document.createElement(%22img%22)%3B%0A%20%20%20%20%20%20%20%20img.src%3Dawait%20dataUrl(rec.blob)%3B%0A%20%20%20%20%20%20%20%20fig.appendChild(img)%3B%0A%20%20%20%20%20%20%20%20const%20cap%3Dwin.document.createElement(%22figcaption%22)%3B%0A%20%20%20%20%20%20%20%20cap.textContent%3Drec.title%2B%22%20%E2%80%94%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%22%2Brec.page%2B%22%20%D0%B8%D0%B7%20%22%2Brec.total%3B%0A%20%20%20%20%20%20%20%20fig.appendChild(cap)%3B%20body.appendChild(fig)%3B%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20win.document.close()%3B%0A%20%20%20%20%20%20say(%22%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%20(%22%2Brecords.length%2B%22%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86).%20%D0%92%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D1%88%D0%B5%D0%BC%D1%81%D1%8F%20%D0%BE%D0%BA%D0%BD%D0%B5%20%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C%20%E2%86%92%20%D0%A1%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BA%D0%B0%D0%BA%20PDF.%22)%3B%0A%20%20%20%20%7D%20catch(e)%20%7B%20say(%22%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%3A%20%22%2Be.message)%3B%20%7D%0A%20%20%20%20finally%20%7B%20button(%22dvfu-export%22).disabled%3Dfalse%3B%20%7D%0A%20%20%7D%3B%0A%20%20button(%22dvfu-close%22).onclick%3D()%3D%3Epanel.remove()%3B%0A%20%20say(%22%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%22%20%2B%20currentId%20%2B%20%22.%20%D0%93%D0%BE%D1%82%D0%BE%D0%B2%20%D0%BA%20%D1%81%D0%B1%D0%BE%D1%80%D1%83.%22)%3B%0A%7D)()%3B'))})()
+javascript:(() => {
+  "use strict";
+  const MATERIALS = [
+    ["О курсе. Введение в Макроэкономику", "3886169"],
+    ["Лекция 1: Базовые показатели", "3967115"],
+    ["Экономический рост: как управлять развитием", "3967117"],
+    ["Почему экономики растут: модель Солоу без лишней математики", "3967119"],
+    ["Эндогенный экономический рост", "3967120"],
+    ["Догоняющее развитие и конвергенция", "3967121"],
+    ["Единая теория роста: от Мальтуса к современному росту", "3967122"],
+    ["От долгосрочного роста к краткосрочным колебаниям", "3967123"],
+    ["Экономические циклы, безработица и инфляция", "3967124"],
+    ["Деньги и банковская система", "3967125"]
+  ];
+  const DB_NAME = "DVFU_LMS_COLLECTOR";
+  const STORE = "pages";
+  const currentId = location.pathname.match(/\/materials\/(\d+)/)?.[1];
+  if (!currentId) { alert("Открой материал курса в LMS перед запуском сборщика."); return; }
+
+  const old = document.getElementById("dvfu-collector-panel");
+  if (old) old.remove();
+  const panel = document.createElement("section");
+  panel.id = "dvfu-collector-panel";
+  panel.style.cssText = "position:fixed;z-index:2147483647;right:10px;bottom:10px;width:min(340px,calc(100vw - 20px));max-height:75vh;overflow:auto;background:#fff;color:#111;border:2px solid #333;border-radius:12px;padding:12px;font:14px Arial;box-shadow:0 4px 24px #0006";
+  panel.innerHTML = '<b>DVFU — сборщик материалов</b><div id="dvfu-status" style="margin:8px 0">Подключение к хранилищу…</div><div style="display:grid;gap:7px"><button id="dvfu-collect">Собрать страницы этого PDF</button><button id="dvfu-next">Открыть следующий материал</button><button id="dvfu-export">Сформировать общий документ</button><button id="dvfu-count">Проверить собранное</button><button id="dvfu-close">Закрыть панель</button></div><small style="display:block;margin-top:8px">После перехода на следующий материал запусти эту закладку ещё раз. Прогресс хранится в IndexedDB.</small>';
+  document.body.appendChild(panel);
+  const status = panel.querySelector("#dvfu-status");
+  const say = s => { status.textContent = s; };
+  const button = id => panel.querySelector("#" + id);
+  const openDB = () => new Promise((resolve,reject) => {
+    const req = indexedDB.open(DB_NAME, 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE, {keyPath:"key"});
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+  const put = async record => {
+    const db = await openDB();
+    await new Promise((resolve,reject) => {
+      const tx = db.transaction(STORE,"readwrite");
+      tx.objectStore(STORE).put(record);
+      tx.oncomplete = resolve; tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+  };
+  const all = async () => {
+    const db = await openDB();
+    const result = await new Promise((resolve,reject) => {
+      const req = db.transaction(STORE,"readonly").objectStore(STORE).getAll();
+      req.onsuccess = () => resolve(req.result); req.onerror = () => reject(req.error);
+    });
+    db.close(); return result;
+  };
+  const wait = ms => new Promise(r => setTimeout(r,ms));
+  const getCanvas = page => {
+    const canvases = [...document.querySelectorAll("canvas.react-pdf__Page__canvas")];
+    return canvases.find(c => Number(c.closest("[data-page-number]")?.getAttribute("data-page-number")) === page)
+      || canvases.find(c => Number(c.getAttribute("data-page-number")) === page)
+      || (page === Number(document.querySelector("input.pdf-controls__value")?.value) ? canvases.find(c => c.width > 500 && c.height > 300) : null);
+  };
+  const getTotal = () => {
+    const input = document.querySelector("input.pdf-controls__value");
+    const candidates = [input?.max, input?.getAttribute("max"), input?.getAttribute("aria-valuemax")];
+    for (const x of candidates) if (x && /^\d+$/.test(String(x)) && Number(x)>0) return Number(x);
+    const root = input?.parentElement?.parentElement || document.body;
+    const text = (root.innerText || "").replace(/\s+/g," ");
+    const patterns = [/\/\s*(\d{1,4})\b/, /из\s*(\d{1,4})/i, /of\s*(\d{1,4})/i];
+    for (const re of patterns) { const m = text.match(re); if (m && Number(m[1])>0) return Number(m[1]); }
+    return null;
+  };
+  const setPage = async page => {
+    const input = document.querySelector("input.pdf-controls__value");
+    if (!input) throw new Error("Не найдено поле номера страницы PDF.");
+    const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,"value").set;
+    setter.call(input,String(page));
+    input.dispatchEvent(new Event("input",{bubbles:true}));
+    input.dispatchEvent(new Event("change",{bubbles:true}));
+    input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true}));
+    input.dispatchEvent(new KeyboardEvent("keyup",{key:"Enter",bubbles:true}));
+    input.blur();
+    for (let i=0;i<35;i++) {
+      await wait(250);
+      const canvas = getCanvas(page);
+      if (canvas && canvas.width>500 && canvas.height>300) return canvas;
+    }
+    throw new Error("Страница " + page + ": PDF не успел отрисоваться.");
+  };
+  const blobOf = canvas => new Promise((resolve,reject) => canvas.toBlob(b => b ? resolve(b) : reject(new Error("Не удалось получить изображение страницы.")),"image/png"));
+  const collect = async () => {
+    const input = document.querySelector("input.pdf-controls__value");
+    if (!input) throw new Error("На странице не найден PDF viewer. Возможно, это не PDF-материал.");
+    const total = getTotal();
+    if (!total) throw new Error("Не удалось надёжно определить общее число страниц. Сбор остановлен, чтобы не потерять страницы.");
+    const title = MATERIALS.find(x=>x[1]===currentId)?.[0] || document.title;
+    let done=0;
+    for (let page=1; page<=total; page++) {
+      say("Материал " + currentId + ": страница " + page + " из " + total);
+      const canvas = await setPage(page);
+      const blob = await blobOf(canvas);
+      await put({key:currentId+":"+String(page).padStart(4,"0"),materialId:currentId,title,page,total,blob,savedAt:Date.now()});
+      done++;
+    }
+    say("Готово: сохранено " + done + " страниц материала " + currentId + ".");
+  };
+  const dataUrl = blob => new Promise((resolve,reject) => {
+    const reader = new FileReader(); reader.onload=()=>resolve(reader.result); reader.onerror=()=>reject(reader.error); reader.readAsDataURL(blob);
+  });
+  button("dvfu-collect").onclick = async () => {
+    button("dvfu-collect").disabled=true;
+    try { await collect(); } catch(e) { say("Ошибка: " + e.message); }
+    finally { button("dvfu-collect").disabled=false; }
+  };
+  button("dvfu-next").onclick = () => {
+    const i=MATERIALS.findIndex(x=>x[1]===currentId);
+    if (i<0 || i===MATERIALS.length-1) { say("Это последний материал в списке."); return; }
+    location.href="/education/listener/course_player/sessions/1472957/materials/"+MATERIALS[i+1][1];
+  };
+  button("dvfu-count").onclick = async () => {
+    try {
+      const records=await all();
+      const ids=[...new Set(records.map(x=>x.materialId))];
+      say("В хранилище: " + records.length + " страниц; материалов: " + ids.length + " (" + ids.join(", ") + ").");
+    } catch(e) { say("Ошибка хранилища: "+e.message); }
+  };
+  button("dvfu-export").onclick = async () => {
+    button("dvfu-export").disabled=true;
+    try {
+      const records=(await all()).sort((a,b)=>MATERIALS.findIndex(x=>x[1]===a.materialId)-MATERIALS.findIndex(x=>x[1]===b.materialId) || a.page-b.page);
+      if (!records.length) throw new Error("Сначала собери страницы хотя бы одного PDF.");
+      const win=window.open("about:blank","_blank");
+      if (!win) throw new Error("Браузер заблокировал окно экспорта. Разреши всплывающие окна для LMS и повтори.");
+      win.document.write("<!doctype html><html><head><meta charset='utf-8'><title>Материалы макроэкономики — ДВФУ</title><style>@page{size:A4;margin:5mm}body{margin:0}figure{margin:0;page-break-after:always;break-after:page}img{display:block;width:100%;height:auto;max-height:287mm;object-fit:contain}figcaption{font:9px Arial;color:#555;text-align:center;margin:2mm}</style></head><body><h3>Материалы курса «Макроэкономика»</h3></body></html>");
+      const body=win.document.body;
+      for (const rec of records) {
+        const fig=win.document.createElement("figure");
+        const img=win.document.createElement("img");
+        img.src=await dataUrl(rec.blob);
+        fig.appendChild(img);
+        const cap=win.document.createElement("figcaption");
+        cap.textContent=rec.title+" — страница "+rec.page+" из "+rec.total;
+        fig.appendChild(cap); body.appendChild(fig);
+      }
+      win.document.close();
+      say("Документ подготовлен ("+records.length+" страниц). В открывшемся окне выбери печать → Сохранить как PDF.");
+    } catch(e) { say("Ошибка экспорта: "+e.message); }
+    finally { button("dvfu-export").disabled=false; }
+  };
+  button("dvfu-close").onclick=()=>panel.remove();
+  say("Материал " + currentId + ". Готов к сбору.");
+})();
